@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Medidas de seguridad recomendadas (CSP y Referrer-Policy) -->
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:;">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Dynamic Portfolio - Neo-Brutalism</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main styles -->
+    <link rel="stylesheet" href="src/css/style.css">
+</head>
+
+<body>
+    <!-- Language Switcher -->
+    <div class="lang-switch brut-box no-pad">
+        <button id="lang-en" class="brut-btn lang-btn">EN</button>
+        <button id="lang-es" class="brut-btn lang-btn active">ES</button>
+    </div>
+
+    <!-- Intro Animation Loader -->
+    <div id="intro-loader">
+        <div class="loader-content">
+            <h1 class="loader-text" id="loader-text">Loading...</h1>
+            <div class="loader-bar-container">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="main-content">
+            <!-- Left Column -->
+            <div class="left-col">
+                <h1 class="section-title">Trainer info</h1>
+
+                <section class="trainer-card brut-box bg-yellow">
+                    <div class="trainer-photo brut-box no-pad">
+                        <img src="" id="trainer-avatar" alt="Trainer Profile">
+                    </div>
+                    <div class="trainer-details">
+                        <div class="details-header">
+                            <div>
+                                <h2 id="trainer-name" class="font-bold">Loading...</h2>
+                                <p id="trainer-email" class="text-sm">...</p>
+                            </div>
+                            <div class="social-links" id="social-links">
+                                <!-- JS injected -->
+                            </div>
+                        </div>
+
+                        <div class="stats-grid" id="stats-grid">
+                            <!-- JS injected -->
+                        </div>
+
+                        <p class="trainer-bio" id="trainer-bio">
+                            Loading bio...
+                        </p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column -->
+            <div class="right-col">
+                <h2 class="section-title">Work experience</h2>
+
+                <section class="experience-list" id="experience-list">
+                    <!-- JS injected -->
+                </section>
+            </div>
+        </div>
+
+        <!-- Bottom Row -->
+        <div class="bottom-row">
+            <div class="reviews-header">
+                <h2 class="section-title">Students reviews</h2>
+                <button class="brut-btn btn-sm">View all</button>
+            </div>
+
+            <div class="reviews-grid">
+                <!-- Summary Card -->
+                <div class="review-summary-card brut-box bg-pink">
+                    <div class="summary-top">
+                        <div class="rating-large">
+                            <i class="fa-solid fa-star"></i> <span id="rev-avg">0.0</span> <span class="text-muted">/
+                                <span id="rev-max">5.0</span></span>
+                        </div>
+                        <button class="brut-btn btn-sm bg-white">See stats</button>
+                    </div>
+
+                    <div class="summary-bottom">
+                        <div class="rates-count">
+                            <h3 id="rev-total">0</h3>
+                            <p class="text-xs">rates from<br>students</p>
+                        </div>
+                        <div class="sparkline-wrapper">
+                            <svg viewBox="0 0 100 40" class="sparkline">
+                                <path d="M0,35 Q10,20 20,30 T40,15 T60,25 T80,10 T100,20" fill="none" stroke="black"
+                                    stroke-width="2.5"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review list wrapper -->
+                <div class="reviews-list-wrapper" id="reviews-list">
+                    <!-- JS Injected -->
+                </div>
+            </div>
+        </div>
+
+
+    </div> <!-- Final del Container -->
+
+    <!-- Site Footer Normal sin espacios -->
+    <footer class="site-footer">
+        <div class="footer-content" style="text-align: center;">
+            <h3 class="font-bold section-title" style="margin-bottom: 8px;">Saul Medina Osornio</h3>
+            <p class="text-sm" id="footer-title">Técnico Superior Universitario en Desarrollo de Software
+                Multiplataforma</p>
+            <p class="text-xs" style="margin-top: 16px; color: #a1a1aa;" id="footer-rights">© 2026 Saul Medina Osornio.
+                Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="src/js/script.js"></script>
+</body>
+
+</html>

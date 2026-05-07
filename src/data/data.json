@@ -1,0 +1,153 @@
+{
+  "profile": {
+    "name": "Saul Medina Osornio",
+    "title": "Técnico Superior Universitario en Desarrollo de Software Multiplataforma",
+    "email": "SaulMedinaOsornio@outlook.com",
+    "phone": "(52) 5614867149",
+    "github": "https://github.com/SolYX1349",
+    "location": "México, Nicolas Romero",
+    "bio": "Estudiante apasionado por el desarrollo Backend con conocimientos en tópicos de Frontend. Me entusiasma aprender nuevas tecnologías y alcanzar un nivel avanzado de comprensión en las herramientas que utilizo. Disfruto colaborar en equipos multidisciplinarios. Mi objetivo profesional es convertirme en un especialista en DevOps, combinando mi interés por el desarrollo, la operación y la implementación de soluciones tecnológicas eficientes y escalables."
+  },
+  "education": [
+    {
+      "degree": "Técnico Superior Universitario en Desarrollo Multiplataforma",
+      "institution": "Universidad Tecnológica Fidel Velázquez - México",
+      "period": "abril 2023 - Actualmente",
+      "details": [
+        "Cursos destacados: Programación en Java, Bases de Datos SQL, Desarrollo Web.",
+        "Proyecto final: Desarrollo de una aplicación multiplataforma para gestión de tareas."
+      ]
+    }
+  ],
+  "detailedSkills": {
+    "Backend": [
+      {
+        "name": "Java",
+        "icon": "fa-brands fa-java",
+        "description": "Manejo de programación orientada a objetos (POO), colecciones, diseño de APIs robustas y control de dependencias con Maven."
+      },
+      {
+        "name": "PHP",
+        "icon": "fa-brands fa-php",
+        "description": "Desarrollo dinámico del lado del servidor, integración con bases de datos relacionales, manejo de sesiones y autenticación."
+      },
+      {
+        "name": "Bases de Datos",
+        "icon": "fa-solid fa-database",
+        "description": "Modelado de datos, normalización, creación de tablas y consultas estructuradas en motores SQL y MySQL."
+      },
+      {
+        "name": "Python",
+        "icon": "fa-brands fa-python",
+        "description": "Creación de scripts para automatización de tareas y manejo de datos utilizando librerías como Pandas."
+      }
+    ],
+    "Frontend": [
+      {
+        "name": "HTML5",
+        "icon": "fa-brands fa-html5",
+        "description": "Estructuración semántica de páginas web, asegurando la accesibilidad y correcta jerarquía de la información."
+      },
+      {
+        "name": "CSS3",
+        "icon": "fa-brands fa-css3-alt",
+        "description": "Estilización de interfaces modernas, manejo de Flexbox, Grid y principios visuales de diseño responsivo."
+      },
+      {
+        "name": "JavaScript",
+        "icon": "fa-brands fa-js",
+        "description": "Lógica en el cliente, manipulación del DOM, consumo de APIs (Fetch/Promises) y eventos asíncronos."
+      }
+    ],
+    "Despliegue & Herramientas": [
+      {
+        "name": "Git & GitHub",
+        "icon": "fa-brands fa-github",
+        "description": "Control de versiones distribuido, creación de ramas (Git Flow), resolución de conflictos y colaboración."
+      },
+      {
+        "name": "Docker",
+        "icon": "fa-brands fa-docker",
+        "description": "Creación de contenedores básicos para aislar entornos de desarrollo y facilitar el despliegue del software."
+      },
+      {
+        "name": "Figma",
+        "icon": "fa-brands fa-figma",
+        "description": "Prototipado rápido, diseño interativo (Wireframes) y planificación de interfaz de usuario UX/UI."
+      }
+    ],
+    "Testing": [
+      {
+        "name": "JUnit",
+        "icon": "fa-solid fa-vial",
+        "description": "Escritura de pruebas unitarias para asegurar la calidad y correcto funcionamiento de los métodos en Java."
+      }
+    ],
+    "Sistemas Operativos": [
+      {
+        "name": "Linux",
+        "icon": "fa-brands fa-linux",
+        "description": "Manejo fundamental de la terminal, gestión de permisos, navegación avanzada y configuración de entornos."
+      },
+      {
+        "name": "Windows 10",
+        "icon": "fa-brands fa-windows",
+        "description": "Asignación de variables de entorno, configuración de rutas, uso de PowerShell y administración de seguridad para desarrollo."
+      },
+      {
+        "name": "Windows 11",
+        "icon": "fa-brands fa-windows",
+        "description": "Manejo fluido del nuevo entorno gráfico, así como integración avanzada con arquitecturas modernas usando WSL."
+      }
+    ]
+  },
+  "softSkills": [
+    "Trabajo en equipo, comunicación efectiva, liderazgo, aprendizaje autónomo."
+  ],
+  "projects": [
+    "Desarrolle una aplicación de una tienda de bicicletas, modelando la base de datos, desarrollando e implementación con un control de versiones git (Flow), utilizando la metodología de SCRUM.",
+    "Desarrolle una aplicación Desktop con Python (Pandas y Tkinter) para el manejo de formatos Excel en las calificaciones de toda la universidad.",
+    "Desarrolle y gestiones varios equipos de trabajo, para poder mantener un buen flujo en el desarrollo e implementación del software.",
+    "Desarrolle nodos de inteligencia artificial para implementarlos a mi proyecto de reconocimiento facial, Página Web Personal",
+    "Creación de una página web estática utilizando HTML5, CSS y JavaScript para mostrar mi portafolio y habilidades.",
+    "Desarrolle una aplicación web para un restaurante bar, que requería una solución moderna para sus usuarios."
+  ],
+  "languages": [
+    "Inglés: Nivel B2 (Capaz de mantener conversaciones técnicas y leer documentación en inglés)."
+  ],
+  "interests": [
+    "Participación en convenciones y comunidades de desarrollo.",
+    "Lectura de blogs y libros sobre Código Limpio y desarrollo backend.",
+    "Contribución a proyectos de código abierto en GitHub."
+  ],
+  "books": [
+    {
+      "cover": "https://m.media-amazon.com/images/I/71nj3JM-igL._AC_UF1000,1000_QL80_.jpg",
+      "title": "Clean Code",
+      "subtitle": "Robert C. Martin",
+      "description": "Una guía indispensable para escribir código limpio, legible y fácil de mantener.",
+      "summary": "Aprendí a nombrar variables correctamente, aplicar refactorización, y la importancia de que el código se lea de manera fluida y declarativa."
+    },
+    {
+      "cover": "https://refactoring.guru/images/patterns/book/web-cover-en.png",
+      "title": "Refactoring",
+      "subtitle": "Martin Fowler",
+      "description": "Principios funcionales para reestructurar código existente sin cambiar su comportamiento externo.",
+      "summary": "Mejoró mi catálogo de patrones de refactorización y me brindó técnicas para lidiar y mejorar código legacy de forma segura e iterativa."
+    },
+    {
+      "cover": "https://m.media-amazon.com/images/I/819DmGB3vhL._AC_UF1000,1000_QL80_.jpg",
+      "title": "Head First Java",
+      "subtitle": "Kathy Sierra & Bert Bates",
+      "description": "Un enfoque visual, intuitivo y ameno para dominar por completo la programación orientada a objetos usando el lenguaje de Java.",
+      "summary": "Conocí y afiancé los fundamentos de POO, conceptos como la encapsulación, herencia, y el manejo seguro de colecciones o excepciones."
+    },
+    {
+      "cover": "https://m.media-amazon.com/images/I/71stxGw9JgL._AC_UF1000,1000_QL80_.jpg",
+      "title": "Clean Architecture",
+      "subtitle": "Robert C. Martin",
+      "description": "Reglas universales para estructurar el diseño del software separando de manera concisa preocupaciones a través de límites arquitectónicos.",
+      "summary": "Comprendí a profundidad el principio de inversión de dependencias y por qué la lógica de negocio debe ser completamente independiente del framework, Base de Datos o UI."
+    }
+  ]
+}
